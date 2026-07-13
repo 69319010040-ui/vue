@@ -10,6 +10,16 @@
             <label>นามสกุล:</label>
             <input type="text" v-model="surname_box" placeholder="กรอกนามสกุล"/>
           </div>
+          <div class="fom-group">
+          <label>เพศ</label>
+          <label>
+          <input type="radio" v-model="sex" value="male">  ชาย
+          </label>
+          <label>
+          <input type="radio" v-model="sex" value="female"> หญิง
+          </label>
+
+          </div>
             <div class="form-group">
                 <button type="submit">Click</button>
 
@@ -27,8 +37,9 @@
 import { ref } from 'vue';
 const name_box = ref('');
 const surname_box = ref('');
+const sex = ref('');
 const alert_data = () => {
-alert('ยินดีต้อนรับ คุณ' + name_box.value + ' '+surname_box.value);
+alert('ยินดีต้อนรับ คุณ' + name_box.value + ' '+surname_box.value + ' ' + 'เพศ'+sex.value);
     
 }
 </script>
